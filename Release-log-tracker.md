@@ -1,6 +1,7 @@
 ## New Features
 
 * added `ConstrainedResetMap` ([#73](https://github.com/JuliaReach/MathematicalSystems.jl/pull/73))
+* added `@map` macro ([#70](https://github.com/JuliaReach/MathematicalSystems.jl/pull/70))
 
 ## Enhancements
 
