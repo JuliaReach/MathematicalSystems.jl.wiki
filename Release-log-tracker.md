@@ -6,3 +6,4 @@
 ## Enhancements
 
 * added `stateset` for `ConstrainedIdentityMap` ([#72](https://github.com/JuliaReach/MathematicalSystems.jl/pull/72))
+* added missing export statements for some map types ([#71](https://github.com/JuliaReach/MathematicalSystems.jl/pull/71)) 
