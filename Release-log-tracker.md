@@ -1,5 +1,7 @@
 ## New Features
 
+* add `BlackBox` system types, that represent an ODE given by a right-hand side, `x' = f(x, u)` ([#84](https://github.com/JuliaReach/MathematicalSystems.jl/pull/84))
+
 ## Enhancements
 
 * removed redundant type argument `N` in `IdentityMultiple` constructor `I(λ, n, N)` from `UniformScaling` ([#86](https://github.com/JuliaReach/MathematicalSystems.jl/pull/86))
