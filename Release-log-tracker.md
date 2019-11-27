@@ -1,6 +1,6 @@
 ## New Features
 
-*
+* Add `ispolynomial` function ([#77](https://github.com/JuliaReach/MathematicalSystems.jl/pull/77))
 
 ## Enhancements
 
