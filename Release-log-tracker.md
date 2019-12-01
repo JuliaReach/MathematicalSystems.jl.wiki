@@ -1,6 +1,7 @@
 ## New Features
 
-* Add `ispolynomial` function ([#77](https://github.com/JuliaReach/MathematicalSystems.jl/pull/77))
+* added `ispolynomial` function ([#77](https://github.com/JuliaReach/MathematicalSystems.jl/pull/77))
+* added `Noisy...` systems ([#100](https://github.com/JuliaReach/MathematicalSystems.jl/pull/100))
 
 ## Enhancements
 
@@ -8,4 +9,4 @@
 
 ## Other
 
-* Bump Documenter to v0.23 and make the required updates ([#98](https://github.com/JuliaReach/MathematicalSystems.jl/pull/98))
+* bumped `Documenter` to v0.23 and make the required updates ([#98](https://github.com/JuliaReach/MathematicalSystems.jl/pull/98))
