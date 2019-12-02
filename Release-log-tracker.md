@@ -10,4 +10,4 @@
 
 ## Other
 
-* bumped `Documenter` to v0.23 and make the required updates ([#98](https://github.com/JuliaReach/MathematicalSystems.jl/pull/98))
+* pinned `Documenter` to v0.23 and made the required updates ([#98](https://github.com/JuliaReach/MathematicalSystems.jl/pull/98))
