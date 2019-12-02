@@ -2,6 +2,7 @@
 
 * added `ispolynomial` function ([#77](https://github.com/JuliaReach/MathematicalSystems.jl/pull/77))
 * added `Noisy...` systems ([#100](https://github.com/JuliaReach/MathematicalSystems.jl/pull/100))
+* successor state for some discrete systems ([#99](https://github.com/JuliaReach/MathematicalSystems.jl/pull/99))
 
 ## Enhancements
 
