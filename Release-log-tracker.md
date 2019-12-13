@@ -1,6 +1,6 @@
 ## New Features
 
-* 
+* New traits `iscontrolled` and `isconstrained` ([#108](https://github.com/JuliaReach/MathematicalSystems.jl/pull/108))
 
 ## Enhancements
 
