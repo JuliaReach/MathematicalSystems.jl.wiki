@@ -7,4 +7,4 @@
 
 ## Bug fixes
 
-* https://github.com/JuliaReach/MathematicalSystems.jl/pull/114
+* Fix bug of `@map` macro ([#114](https://github.com/JuliaReach/MathematicalSystems.jl/pull/114))
