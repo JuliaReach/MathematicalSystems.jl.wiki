@@ -5,6 +5,6 @@
 
 * 
 
-## Other
+## Bug fixes
 
-* 
+* https://github.com/JuliaReach/MathematicalSystems.jl/pull/114
