@@ -9,3 +9,7 @@
 ## Bug fixes
 
 * 
+
+## Internal changes
+
+* Rename the affine term to `c` in `AffineSystems` and `ConstrainedAffineSystems` ([#124](https://github.com/JuliaReach/MathematicalSystems.jl/pull/124))
