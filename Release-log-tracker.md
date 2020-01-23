@@ -2,6 +2,8 @@
 
 * Equality and approximate equality check between systems ([#121](https://github.com/JuliaReach/MathematicalSystems.jl/pull/121))
 
+* Add `@system` macro ([#125](https://github.com/JuliaReach/MathematicalSystems.jl/pull/125))
+
 ## Enhancements
 
 * 
