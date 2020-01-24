@@ -15,4 +15,6 @@
 ## Internal changes
 
 * Rename the affine term to `c` in `AffineSystems` and `ConstrainedAffineSystems` ([#124](https://github.com/JuliaReach/MathematicalSystems.jl/pull/124))
+* Rename the affine term to `c` in affine maps ([#135](https://github.com/JuliaReach/MathematicalSystems.jl/pull/135))
+
 * Update Project.toml to comply with Julia v1.4 ([#132](https://github.com/JuliaReach/MathematicalSystems.jl/pull/132))
