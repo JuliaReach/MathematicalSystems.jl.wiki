@@ -4,7 +4,8 @@
 
 ## New features
 
-*
+* Overload more arithmetic operations for `IdentityMultiple` ([#150](https://github.com/JuliaReach/MathematicalSystems.jl/pull/150))
+
 
 ## Enhancements
 
