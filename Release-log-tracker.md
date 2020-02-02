@@ -9,7 +9,7 @@
 ## Enhancements
 
 * Add getter function `initial_state` for an initial-value problem ([#151](https://github.com/JuliaReach/MathematicalSystems.jl/pull/151))
-
+* Add getter functions for field names of systems ([#152](https://github.com/JuliaReach/MathematicalSystems.jl/pull/152))
 
 ## Bug fixes
 
