@@ -1,6 +1,6 @@
 ## Breaking changes
 
-* 
+*
 
 ## New features
 
@@ -20,4 +20,4 @@
 
 ## Internal changes
 
-* 
+* Add a test for the behavior of `@system` call without parentheses, ie. like `@system x' = Ax` ([#156](https://github.com/JuliaReach/MathematicalSystems.jl/pull/156))
