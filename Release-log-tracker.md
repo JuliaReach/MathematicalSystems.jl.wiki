@@ -6,13 +6,13 @@
 
 * Overload more arithmetic operations for `IdentityMultiple` ([#150](https://github.com/JuliaReach/MathematicalSystems.jl/pull/150))
 
-
 ## Enhancements
 
 * Add getter function `initial_state` for an initial-value problem ([#151](https://github.com/JuliaReach/MathematicalSystems.jl/pull/151))
 * Add getter functions for field names of systems ([#152](https://github.com/JuliaReach/MathematicalSystems.jl/pull/152))
 * In @system: add template f_(x_,u_) to allow for arbitrary input ([#154](https://github.com/JuliaReach/MathematicalSystems.jl/pull/154))
 * Update docs of some discretization algorithms ([#153](https://github.com/JuliaReach/MathematicalSystems.jl/pull/153))
+* Traits are extended for systems types as well ([#158](https://github.com/JuliaReach/MathematicalSystems.jl/pull/158))
 
 ## Bug fixes
 
