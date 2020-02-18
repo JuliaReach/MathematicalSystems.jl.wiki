@@ -17,6 +17,7 @@
 * Update docs of some discretization algorithms ([#153](https://github.com/JuliaReach/MathematicalSystems.jl/pull/153))
 * Traits are extended for systems types as well ([#158](https://github.com/JuliaReach/MathematicalSystems.jl/pull/158))
 * Fix numeric types in parsing scalar equation ([#169](https://github.com/JuliaReach/MathematicalSystems.jl/pull/169))
+* Fix some scalar corner cases in `@system` ([#168](https://github.com/JuliaReach/MathematicalSystems.jl/pull/168))
 
 ## Bug fixes
 
