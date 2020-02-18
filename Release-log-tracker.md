@@ -6,6 +6,7 @@
 
 * Overload more arithmetic operations for `IdentityMultiple` ([#150](https://github.com/JuliaReach/MathematicalSystems.jl/pull/150))
 * Add negation operator for identity multiple ([#170](https://github.com/JuliaReach/MathematicalSystems.jl/pull/170))
+* The `@system` macro now handles initial-value problems ([#147](https://github.com/JuliaReach/MathematicalSystems.jl/pull/147))
 
 ## Enhancements
 
