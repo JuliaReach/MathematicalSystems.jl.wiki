@@ -1,4 +1,3 @@
-## RELEASE LOG FOR V0.11.0
 
 ## Breaking changes
 
@@ -10,7 +9,7 @@
 
 ## Enhancements
 
-* 
+* Check order in `IdentityMultiple` constructor ([#185](https://github.com/JuliaReach/MathematicalSystems.jl/pull/185))
 
 ## Bug fixes
 
