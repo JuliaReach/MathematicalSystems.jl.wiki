@@ -5,7 +5,7 @@
 
 ## New features
 
-* 
+* Create initial-value problem (`@ivp`) macro ([#148](https://github.com/JuliaReach/MathematicalSystems.jl/pull/148))
 
 ## Enhancements
 
