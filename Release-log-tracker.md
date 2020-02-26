@@ -6,6 +6,7 @@
 ## New features
 
 * Create initial-value problem (`@ivp`) macro ([#148](https://github.com/JuliaReach/MathematicalSystems.jl/pull/148))
+* Add getter function for systems ([#191](https://github.com/JuliaReach/MathematicalSystems.jl/pull/191))
 
 ## Enhancements
 
