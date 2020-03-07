@@ -12,6 +12,7 @@
 
 * Check order in `IdentityMultiple` constructor ([#185](https://github.com/JuliaReach/MathematicalSystems.jl/pull/185))
 * Improve error messages in `@system` ([#186](https://github.com/JuliaReach/MathematicalSystems.jl/pull/186))
+* Revise docstrings of systems types ([#196](https://github.com/JuliaReach/MathematicalSystems.jl/pull/196))
 
 ## Bug fixes
 
