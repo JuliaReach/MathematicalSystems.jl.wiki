@@ -5,8 +5,7 @@
 
 ## New features
 
-* Return nothing for getter methods that are not supported
-#217
+* 
 
 ## Enhancements
 
